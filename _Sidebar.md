@@ -7,3 +7,7 @@ Introduction
 * [Getting Started ](https://github.com/satisfyu/Vinery/wiki/Getting-started)
 
 Crafting Stations 
+
+*[Cooking Pot](https://github.com/satisfyu/Vinery/wiki/Cooking-Pot)
+
+
