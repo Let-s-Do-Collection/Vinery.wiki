@@ -42,7 +42,7 @@ Both the filling and the crushing will be visually shown - once done you can ext
 
 Grapejuice can be fermented into Wine. Different variations of Grapejuice and Ingredients will result in different Wine. Each Wine does have a different Effect. 
 
-<p style="text-align: center;"><img src="https://imgur.com/1qllht4.png" alt="grapes" width="500"></p>
+<p style="text-align: center;"><img src="https://imgur.com/1qllht4.png" alt="grapes" width="200"></p>
 
 Use an Aging Barrel to ferment Juice into Wine. It provides a built-in recipe Book that shows you all available sorts of Wine and their recipes. 
 
