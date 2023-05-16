@@ -1,11 +1,3 @@
-# Getting started
-
-
-Every wine starts with grapes, and there is a limited variety of grapes available.
-
-<br>
-<br>
-
 ## Grapes
 
 There are actually 4 different varieties of Grapes available<br>
