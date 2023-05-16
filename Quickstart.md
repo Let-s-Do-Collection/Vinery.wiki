@@ -11,3 +11,7 @@ There are actually 4 different varieties of Grapes available:
 Light, Heavy, vigorous and resilient<br>
 <br>
 Each of them are found in different biomes and will affect your wines different. For example: You can find resilient Grapes mostly in Jungle Biomes and you can craft mostly Wines with the ability to heal with it. Heavy Grapes are found in cold Biomes; such as Taiga or Old Growth Pine Forests. Most Wines crafted with heavy Grapes will give you the ability to increase your Protection. 
+<br>
+<br>
+
+![](https://media.forgecdn.net/attachments/519/661/wandering_trader.png)
