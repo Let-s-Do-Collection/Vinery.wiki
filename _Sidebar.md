@@ -8,6 +8,6 @@ Introduction
 
 Crafting Stations 
 
-*[Cooking Pot](https://github.com/satisfyu/Vinery/wiki/Cooking-Pot)
+* [Cooking Pot](https://github.com/satisfyu/Vinery/wiki/Cooking-Pot)
 
 
