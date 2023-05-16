@@ -6,16 +6,20 @@ This wiki is consistently updated to reflect the latest developments, so make su
 
 ***
 
-**Development**
+# **Development**
 
-1.19.4  - Architectury   - Active 
-1.19.2  - Architectury   - Active 
-1.19.2  - Forge          - Discontinued 
-1.19.2  - Fabric         - Discontinued 
-1.18.2  - Fabric         - Discontinued 
+Most recent Vinery Version<br>
+1.2.6<br>
+
+Supported Minecraft Versions<br>
+1.19.4  - Architectury   - Active<br>
+1.19.2  - Architectury   - Active<br>
+1.19.2  - Forge          - Discontinued<br>
+1.19.2  - Fabric         - Discontinued <br>
+1.18.2  - Fabric         - Discontinued <br>
 
 ***
 
-**Contributing**
+# **Contributing**
 
 If you're interested in contributing by addressing issues or suggesting improvements to the current codebase, we welcome you to open a pull request. 
