@@ -14,4 +14,4 @@ Each of them are found in different biomes and will affect your wines different.
 <br>
 <br>
 
-![](https://media.forgecdn.net/attachments/519/661/wandering_trader.png)
+![](https://imgur.com/8UXsGeA.png)
