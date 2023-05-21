@@ -9,7 +9,7 @@ This wiki is consistently updated to reflect the latest developments, so make su
 # **Development**
 
 Most recent Vinery Version<br>
-1.2.6<br>
+1.2.8<br>
 
 Supported Minecraft Versions<br>
 1.19.4  - Architectury   - Active<br>
