@@ -20,7 +20,6 @@ Here you can find some answers to the most frequently asked questions and a plai
 | MissLilitu    | For constant support, guideline and art decisions              |
 | BaumeisterJo  | For Development and Contributing                               |
 | Cristelknight | For Development and Contributing                               |
-| EC.           | For Development and Contributing                               |
 | Ninidaj.      | For contributing FR translation                                |
 | alpeerkaraca  | For contributing TR translation                                |
 | Tefnya        | For contributing RU translation                                |
