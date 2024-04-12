@@ -7,7 +7,7 @@ Required to process grapes into grape juice.
 
 Fill the pot with the respective grapes until it is completely full, jump in and hop/move around in it until the grapes have turned into grape juice. Then, you can extract the freshly pressed grape juice with wine bottles.
 
-**Note:** You can't mix different Grape Variants. 
+**Note:** You can't mix different Grape Variants.
 
 ***
 
@@ -20,7 +20,7 @@ The Fermentation Barrel is your primary crafting station for making Wine.
 
 **Usage**
 
-The block works similarly to the already known crafting stations in Minecraft: It has 4 input slots for ingredients (left), one input slot for a fuel source (middle), and one output slot (right). It also offers a built-in recipe book that displays all available recipes and the ingredients required for them.
+The block works similarly to the already known crafting stations in Minecraft: It has 4 input slots for ingredients (left), one input slot for a wine bottle (middle), and one output slot (right). It also offers a built-in recipe book that displays all available recipes and the ingredients required for them.
 
 Once you've placed the ingredients needed for the respective recipe into the corresponding input slots, it takes about 12 seconds for the crafting process to complete - the crafted item then appears in the output slot.
 
@@ -35,35 +35,37 @@ Once you've placed the ingredients needed for the respective recipe into the cor
 ### Apple Press
 <img src="https://imgur.com/8IpBizE.png" alt="hops" align="left" width="40" height="60" style="margin-right:20px;">
 
-Like the Fermentation Barrel, the Apple Press also resembles the crafting stations in Minecraft. Its main purpose is to be able to make Apple Mash.
+The Apple Press is a crafting station for making Apple Mash.
 
 <br>
 
 **Usage**
 
-The Apple Press only has 1 input slots for apples (top left) and one output slot (right).
+Like the Fermentation Barrel, the Apple Press also resembles the crafting stations in Minecraft. The Apple Press only has 1 input slot for apples (top left) and one output slot (right).
 
-Once you've placed the ingredients needed for the respective recipe into the corresponding input slots, it takes a few seconds for the crafting process to complete - the crafted item then appears in the output slot.
+Once you've placed the apples into the input slot, it takes a few seconds for the crafting process to complete - the Apple Mash then appears in the output slot.
+
+**Note:** The Apple Press also acts as a workstation for Winemaker Villagers.
 
 ***
 
 ### Lattice
 <img src="https://imgur.com/Q9j9Zy7.png" alt="lattice" align="left" width="50" height="50" style="margin-right:20px;">
 
-Not just a beautiful decoration option for walls, passageways, etc., but also used to cultivate jungle grapes.
+A beautiful decoration for walls, passageways, etc., which can also be used to cultivate jungle grapes.
 
 <br> 
 
-The application is quite simple: Place your jungle grape seeds by targeting the lattice and right-clicking.
+The application is quite simple: Target the lattice and right-click to place your jungle grape seeds.
 
-**Note:** The lattice connects to the adjacent lattice to the right or left. If you're holding an axe and right-click on the lattice, you can toggle the supports on or off. It also offers two different placement options: on top of the bottom block or on the side of another block.
+**Note:** The lattice connects to the adjacent lattice to the right or left. If you're holding an axe and right-click on the lattice, you can toggle the supports on or off. It also offers two different placement options: on top of the block or on the side of another block.
 
 ***
 
 ### Storage Blocks
 <img src="https://imgur.com/0Mdp9Dg.png" alt="barrel" align="left" width="50" height="50" style="margin-right:20px;">
 
-Used to store wine. Come in various variations regarding wood type, size, and arrangement.
+Used to store wine. Come in diverse variations regarding wood type, size, and arrangement.
 
 <br>
 
@@ -79,7 +81,7 @@ Required to cultivate normal, taiga, and savanna grapes.
 
 <br>
 
-The block is two blocks high, and to place the respective seeds, you must (while holding the seeds) click on the upper part.
+The Stem is two blocks high, and to place the respective seeds, you must (while holding the seeds) click on the upper part.
 
 ***
 
