@@ -1,25 +1,33 @@
-Hey there and welcome to our Wiki!
+<div align="center">
+  <img src="https://imgur.com/XvN4bmx.png" alt="display" width="500"/>
+</div>
 
-This wiki is consistently updated to reflect the latest developments, so make sure to stay tuned for any updates!
+---
+
+Hey and welcome to the Let's Do: Vinery Wiki.
+
+### First of all
+Thank you for downloading and playing Vinery! ❤️
+
+Here you can find some answers to the most frequently asked questions and a plain guideline. Keep in mind, that Brewery is still fairly new and I'm working a lot and hard on them. I'm constantly doing bugfixes, implementing new features, and trying to make it more user-friendly. 
+
+### Special Thanks to
 
 
+|               | Role                                                           |
+|---------------|----------------------------------------------------------------|
+| **YOU**       | For downloading and playing Brewery                            |
+| MissLilitu    | For constant support, guideline and art decisions              |
+| BaumeisterJo  | For Development and Contributing                               |
+| Cristelknight | For Development and Contributing                               |
+| EC.           | For Development and Contributing                               |
+| Ninidaj.      | For contributing FR translation                                |
+| alpeerkaraca  | For contributing TR translation                                |
+| Tefnya        | For contributing RU translation                                |
+| unRoman       | For contributing UK translation.                               |
+| sillymoon     | For contributing CN translation                                |
+| awoolanche    | For contributing PL translation                                |
+| PExPE         | For contributing JP translation                                |
+| agent14bricks | For contributing ES translation                                |
 
-***
 
-# **Development**
-
-Most recent Vinery Version<br>
-1.2.8<br>
-
-Supported Minecraft Versions<br>
-1.19.4  - Architectury   - Active<br>
-1.19.2  - Architectury   - Active<br>
-1.19.2  - Forge          - Discontinued<br>
-1.19.2  - Fabric         - Discontinued <br>
-1.18.2  - Fabric         - Discontinued <br>
-
-***
-
-# **Contributing**
-
-If you're interested in contributing by addressing issues or suggesting improvements to the current codebase, we welcome you to open a pull request. 
