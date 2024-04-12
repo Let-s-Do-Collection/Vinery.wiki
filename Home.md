@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://imgur.com/XvN4bmx.png" alt="display" width="500"/>
+  <img src="https://imgur.com/iD1kIkI.png" alt="display" width="500"/>
 </div>
 
 ---
