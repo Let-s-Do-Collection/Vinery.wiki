@@ -13,6 +13,9 @@
   - [Wine Box](Blocks#Wine-Box)
   - [Wine](Blocks#Wine)
   - [Basket](Blocks#Basket)
+### Items
+  - [Winemaker Armor Set](Items#Armor)
+  - [Completionist Banner](Items#Completionist-Banner)
 
 
 
