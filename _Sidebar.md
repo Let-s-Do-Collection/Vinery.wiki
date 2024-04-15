@@ -16,8 +16,21 @@
 ### Items
   - [Winemaker Armor Set](Items#Armor)
   - [Completionist Banner](Items#Completionist-Banner)
-
-
+### Effects
+- [Teleports](Effects#Teleports)
+- [Magnetic](Effects#Magnetic)
+- [Pint Charisma](Effects#Pint-Charisma)
+- [Partystarter](Effects#Partystarter)
+- [Lava Walker](Effects#Lava-Walker)
+- [Double Jump](Effects#Double-Jump)
+- [Staggering](Effects#Staggering)
+- [Better than Golden Apples!](Effects#Better-than-Golden-Apples!)
+- [Creeper Effect](Effects#Creeper-Effect)
+- [Experience](Effects#Experience)
+- [Climbing](Effects#Climbing)
+- [Saturated](Effects#Saturated)
+- [Water Walking](Effects#Water-Walking)
+- [Perception](Effects#Perception)
 
 
 
