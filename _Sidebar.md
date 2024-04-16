@@ -31,6 +31,10 @@
 - [Saturated](Effects#Saturated)
 - [Water Walking](Effects#Water-Walking)
 - [Perception](Effects#Perception)
-
+### Nether Vinery
+- [Wild Crops](NetherVinery#Wild-Crops)
+- [Obsidian Stem](NetherVinery#Obsidian-Stem)
+- [Nether Bags](NetherVinery#Nether-Bags)
+- [Effects](NetherVinery#Effects)
 
 
