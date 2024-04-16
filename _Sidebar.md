@@ -32,9 +32,9 @@
 - [Water Walking](Effects#Water-Walking)
 - [Perception](Effects#Perception)
 ### Nether Vinery
-- [Wild Crops](NetherVinery#Wild-Crops)
-- [Obsidian Stem](NetherVinery#Obsidian-Stem)
-- [Nether Bags](NetherVinery#Nether-Bags)
-- [Effects](NetherVinery#Effects)
+- [Wild Crops](Nether-Vinery#Wild-Crops)
+- [Obsidian Stem](Nether-Vinery#Obsidian-Stem)
+- [Nether Bags](Nether-Vinery#Nether-Bags)
+- [Effects](Nether-Vinery#Effects)
 
 
