@@ -20,11 +20,18 @@ The Fermentation Barrel is your primary crafting station for making Wine.
 
 **Usage**
 
-The block works similarly to the already known crafting stations in Minecraft: It has 4 input slots for ingredients (left), one input slot for a wine bottle (middle), and one output slot (right). It also offers a built-in recipe book that displays all available recipes and the ingredients required for them.
+The block functions as a crafting station with 4 input slots for ingredients, an integrated fluid handler (fluid bar) with a fill slot, one container slot for bottles, and one output slot.
 
-Once you've placed the ingredients needed for the respective recipe into the corresponding input slots, it takes about 12 seconds for the crafting process to complete - the crafted item then appears in the output slot.
+---
 
-**Note:** Crafting Time can be changed in the config. 
+**Usage**
+
+The crafting process is straightforward. Place the required ingredients into the 4 input slots on the left, and the container (e.g., a wine bottle) into the container slot. Additionally, you’ll need the correct type of juice, which can be added using the fill slot on the left. By hovering over the juice slot, you can view the type and amount of juice currently stored in the barrel.
+
+To empty the barrel, simply shift-right-click on it. Once all requirements are met, the output slot on the right will display the finished product after the crafting process is complete.
+
+**Note:** The built-in recipe book has been removed. Recipes can be viewed using JEI or REI.
+
 
 <div align="center">
 <img src="https://imgur.com/lBJA1rG.png" alt="barrel_fermenting" width="400"/>
@@ -35,15 +42,21 @@ Once you've placed the ingredients needed for the respective recipe into the cor
 ### Apple Press
 <img src="https://imgur.com/8IpBizE.png" alt="hops" align="left" width="40" height="60" style="margin-right:20px;">
 
-The Apple Press is a crafting station for making Apple Mash.
+The Apple Press is a crafting station mainly used for making Apple Mash and Apple Juice.
 
-<br>
+---
 
 **Usage**
 
-Like the Fermentation Barrel, the Apple Press also resembles the crafting stations in Minecraft. The Apple Press only has 1 input slot for apples (top left) and one output slot (right).
+The Apple Press is designed for two main processes: Mashing and Fermenting. It features 3 input slots and 1 output slot, making it an essential tool in apple wine production.
 
-Once you've placed the apples into the input slot, it takes a few seconds for the crafting process to complete - the Apple Mash then appears in the output slot.
+**Mashing**  
+To mash apples, place them in the input slot on the upper left side. After a short crafting time, the Apple Mash will automatically appear in the fermenting input slot in the middle.
+
+**Fermenting**  
+To ferment, use the two input slots in the middle. Place ingredients in the left slot and containers, such as Wine Bottles, in the right slot. The output slot will contain the finished Apple Juice or other fermented products.
+
+---
 
 **Note:** The Apple Press also acts as a workstation for Winemaker Villagers.
 
