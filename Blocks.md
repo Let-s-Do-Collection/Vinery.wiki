@@ -29,6 +29,10 @@ To empty the barrel, simply shift-right-click on it. Once all requirements are m
 <img src="https://imgur.com/wBMjCtl.png" alt="barrel_fermenting" width="400"/>
 </div>
 
+
+
+**Note:** The Fermentation Barrel also acts as a workstation for Winemaker Villagers.
+
 ***
 
 ### Apple Press
@@ -45,10 +49,6 @@ To mash apples, place them in the input slot on the upper left side. After a sho
 
 **Fermenting**  
 To ferment, use the two input slots in the middle. Place ingredients in the left slot and containers, such as Wine Bottles, in the right slot. The output slot will contain the finished Apple Juice or other fermented products.
-
----
-
-**Note:** The Apple Press also acts as a workstation for Winemaker Villagers.
 
 ***
 
