@@ -67,11 +67,13 @@ Jungle Grapes can be found in jungle biomes and all sub-variants. They are quite
 ### Wine Aging
 <img src="https://imgur.com/3E3F9jC.png" alt="vegetation" align="left" width="50" height="50" style="margin-right:20px;">
 
-Every 16 days (384,000 ticks), your wine will gain an additional year of aging, and every five years, it will gain an additional level to its effect up to a maximum effect level of 5. 
+Every 16 days (384,000 ticks), your wine will gain an additional year of aging, and every five years, it will gain an additional level to its effect up to a maximum effect level of 5.
 
-You don't need to perform a special action with your wine to let it age; just leave it in your inventory, a chest, barrel, cabinet, etc.
+With the 1.4.30 Update, the effect will also gain an additional duration of 10 seconds every 5 years.
 
-Duration can be changed in the configuration.
+You don't need to perform any special action with your wine to let it age; just leave it in your inventory, a chest, barrel, cabinet, etc.
+
+All of these values can be altered using the config.
 
 ***
 
