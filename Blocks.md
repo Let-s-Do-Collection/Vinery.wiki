@@ -34,7 +34,7 @@ To empty the barrel, simply shift-right-click on it. Once all requirements are m
 
 
 <div align="center">
-<img src="https://imgur.com/lBJA1rG.png" alt="barrel_fermenting" width="400"/>
+<img src="https://imgur.com/wBMjCtl.png" alt="barrel_fermenting" width="400"/>
 </div>
 
 ***
