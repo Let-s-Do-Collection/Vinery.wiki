@@ -16,14 +16,6 @@ Fill the pot with the respective grapes until it is completely full, jump in and
 
 The Fermentation Barrel is your primary crafting station for making Wine.
 
-<br>
-
-**Usage**
-
-The block functions as a crafting station with 4 input slots for ingredients, an integrated fluid handler (fluid bar) with a fill slot, one container slot for bottles, and one output slot.
-
----
-
 **Usage**
 
 The crafting process is straightforward. Place the required ingredients into the 4 input slots on the left, and the container (e.g., a wine bottle) into the container slot. Additionally, you’ll need the correct type of juice, which can be added using the fill slot on the left. By hovering over the juice slot, you can view the type and amount of juice currently stored in the barrel.
@@ -43,8 +35,6 @@ To empty the barrel, simply shift-right-click on it. Once all requirements are m
 <img src="https://imgur.com/8IpBizE.png" alt="hops" align="left" width="40" height="60" style="margin-right:20px;">
 
 The Apple Press is a crafting station mainly used for making Apple Mash and Apple Juice.
-
----
 
 **Usage**
 
