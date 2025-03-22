@@ -5,9 +5,9 @@ Required to process grapes into grape juice.
 
 <br>
 
-Fill the pot with the respective grapes until it is completely full, jump in and hop/move around in it until the grapes have turned into grape juice. Then, you can extract the freshly pressed grape juice with wine bottles.
+Fill the Pot completely with your selected Grapes until it is full. Jump in and move around to stomp the grapes into fresh Must. Once the Juice is ready, you can collect the freshly pressed Grape Juice with Wine Bottles.
 
-**Note:** You can't mix different Grape Variants.
+<div style="background-color: #f5f5dc; padding: 10px; border-radius: 5px;"> <strong>Note:</strong> You cannot mix different grape variants. </div>
 
 ***
 
@@ -18,7 +18,7 @@ The Fermentation Barrel is your primary crafting station for making Wine.
 
 **Usage**
 
-The crafting process is straightforward. Place the required ingredients into the 4 input slots on the left, and the container (e.g., a wine bottle) into the container slot. Additionally, you’ll need the correct type of juice, which can be added using the fill slot on the left. By hovering over the juice slot, you can view the type and amount of juice currently stored in the barrel.
+The crafting process is straightforward. Place the required ingredients into the 4 input slots on the left, and the container (e.g., a Wine Bottle) into the container slot. Additionally, you’ll need the correct type of Juice, which can be added using the fill slot on the left. By hovering over the juice slot, you can view the type and amount of juice currently stored in the barrel.
 
 To empty the barrel, simply shift-right-click on it. Once all requirements are met, the output slot on the right will display the finished product after the crafting process is complete.
 
@@ -59,7 +59,7 @@ A beautiful decoration for walls, passageways, etc., which can also be used to c
 
 <br> 
 
-The application is quite simple: Target the lattice and right-click to place your jungle grape seeds.
+It’s easy to get started: Just target the lattice and right-click to plant your Jungle Grape Seeds.
 
 **Note:** The lattice connects to the adjacent lattice to the right or left. If you're holding an axe and right-click on the lattice, you can toggle the supports on or off. It also offers two different placement options: on top of the block or on the side of another block.
 
